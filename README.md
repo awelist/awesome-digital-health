@@ -90,6 +90,7 @@ Devices and systems for tracking health metrics and enabling continuous monitori
 - [CareClinic](https://careclinic.io/) — Patient-centered platform for tracking symptoms, medications, mood, sleep, and health trends.
 - [Fitbit Platform](https://dev.fitbit.com/) — APIs and tools for wearable health tracking.
 - [Google Fit](https://developers.google.com/fit) — Platform for collecting and analyzing fitness and health data.
+- [Indexo Health Cloud API](https://indexo.health/docs/api/en) - Public HTTP API documentation (13 endpoints plus optional WebSocket) for non-diagnostic, contact-free fiber-optic under-mattress bed occupancy, heart rate, respiratory rate, sleep, and paired SpO2 ring telemetry (commercial hardware and evaluation credentials required for live calls).
 
 ## Related Awesome Lists
 
