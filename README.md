@@ -55,6 +55,7 @@ Tools and platforms for analyzing healthcare data, improving outcomes, and suppo
 AI systems and frameworks for diagnostics, imaging, prediction, and clinical decision support.
 
 - [DeepMind Health](https://deepmind.google/health/) — AI research initiatives focused on clinical and healthcare applications.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Multilingual evidence-based health reference directory (15 languages), 41 browser-private clinical calculators, 5 installable AI agent skills, and a zero-auth Remote Health MCP server.
 - [MONAI](https://monai.io/) — Open-source framework for medical imaging AI.
 - [NVIDIA Clara](https://developer.nvidia.com/clara) — AI computing platform for medical imaging and genomics.
 
