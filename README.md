@@ -90,6 +90,7 @@ Devices and systems for tracking health metrics and enabling continuous monitori
 - [CareClinic](https://careclinic.io/) — Patient-centered platform for tracking symptoms, medications, mood, sleep, and health trends.
 - [Fitbit Platform](https://dev.fitbit.com/) — APIs and tools for wearable health tracking.
 - [Google Fit](https://developers.google.com/fit) — Platform for collecting and analyzing fitness and health data.
+- [OpenHoop](https://github.com/DarioDML/OpenHoop) — Open source Android and iOS app for WHOOP 5.0 and MG bands that reads the band over Bluetooth and calculates sleep, readiness, training load and stress on the phone, with documented methods and no account or server.
 
 ## Related Awesome Lists
 
