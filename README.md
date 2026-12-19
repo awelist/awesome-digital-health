@@ -31,6 +31,7 @@ Core systems for managing patient records, clinical workflows, and healthcare op
 - [Epic Systems](https://www.epic.com/) — Enterprise electronic health record platform used by hospitals and healthcare systems.
 - [OpenEMR](https://www.open-emr.org/) — Open-source electronic medical record and practice management system.
 - [OpenMRS](https://openmrs.org/) — Open-source platform for building medical record systems in resource-constrained environments.
+- [OpiCalc HMS](https://www.opicalc.com/hms/) — Hospital management workspace for registration, clinical encounters, diagnostics, pharmacy and billing.
 - [Oracle Health (Cerner)](https://www.oracle.com/health/) — EHR and healthcare IT solutions for clinical and operational workflows.
 
 ## Data Standards & Interoperability
