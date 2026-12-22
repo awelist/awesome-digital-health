@@ -40,6 +40,7 @@ Standards and frameworks that enable healthcare systems to exchange and understa
 - [FHIR (Fast Healthcare Interoperability Resources)](https://www.hl7.org/fhir/) — Standard for exchanging healthcare information electronically.
 - [HL7](https://www.hl7.org/) — International standards organization for healthcare data exchange.
 - [LOINC](https://loinc.org/) — Standard for identifying medical laboratory observations.
+- [Records FHIR Validator](https://github.com/medvertical/records-fhir-validator) — Open-source Apache-2.0 TypeScript HL7 FHIR R4/R4B/R5/R6 validation engine, CLI, and GitHub Action for JSON and FHIR XML profiles.
 - [SNOMED CT](https://www.snomed.org/) — Comprehensive clinical terminology for healthcare data.
 
 ## Healthcare Analytics
